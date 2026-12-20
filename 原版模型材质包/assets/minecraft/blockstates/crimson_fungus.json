@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/crimson_fungus"
+      },
+      {
+        "model": "minecraft:block/crimson_fungus_36"
+      },
+      {
+        "model": "minecraft:block/crimson_fungus_72"
+      },
+      {
+        "model": "minecraft:block/crimson_fungus_90"
+      },
+      {
+        "model": "minecraft:block/crimson_fungus_108"
+      },
+      {
+        "model": "minecraft:block/crimson_fungus_144"
+      },
+      {
+        "model": "minecraft:block/crimson_fungus_180"
+      },
+      {
+        "model": "minecraft:block/crimson_fungus_216"
+      },
+      {
+        "model": "minecraft:block/crimson_fungus_252"
+      },
+      {
+        "model": "minecraft:block/crimson_fungus_270"
+      },
+      {
+        "model": "minecraft:block/crimson_fungus_288"
+      },
+      {
+        "model": "minecraft:block/crimson_fungus_324"
+      }
+    ]
+  }
+}

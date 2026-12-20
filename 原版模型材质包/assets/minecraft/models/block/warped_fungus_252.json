@@ -1,0 +1,349 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/warped_fungus",
+    "warped": "minecraft:block/warped_fungus"
+  },
+  "elements": [
+    {
+      "name": "stem",
+      "from": [
+        7,
+        0,
+        7
+      ],
+      "to": [
+        9,
+        5,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            11,
+            9,
+            16
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            9,
+            11,
+            7,
+            16
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            9,
+            11,
+            7,
+            16
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            7,
+            11,
+            9,
+            16
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            7,
+            11,
+            9,
+            13
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            7,
+            14,
+            9,
+            16
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 252,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    },
+    {
+      "name": "cap",
+      "from": [
+        4,
+        5,
+        4
+      ],
+      "to": [
+        12,
+        7,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            7,
+            12,
+            9
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            7,
+            4,
+            9
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            12,
+            7,
+            4,
+            9
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            4,
+            7,
+            12,
+            9
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            5,
+            7,
+            9,
+            11
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 252,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    },
+    {
+      "name": "cap_top_1",
+      "from": [
+        4,
+        7,
+        4
+      ],
+      "to": [
+        12,
+        7,
+        6
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            7,
+            12,
+            9
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            4,
+            7,
+            12,
+            9
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 252,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    },
+    {
+      "name": "cap_top_2",
+      "from": [
+        4,
+        7,
+        6
+      ],
+      "to": [
+        12,
+        7,
+        8
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            12,
+            9,
+            4,
+            7
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            9,
+            4,
+            7
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 252,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    },
+    {
+      "name": "cap_top_3",
+      "from": [
+        4,
+        7,
+        8
+      ],
+      "to": [
+        12,
+        7,
+        10
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            7,
+            12,
+            9
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            4,
+            7,
+            12,
+            9
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 252,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    },
+    {
+      "name": "cap_top_4",
+      "from": [
+        4,
+        7,
+        10
+      ],
+      "to": [
+        12,
+        7,
+        12
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            12,
+            10,
+            4,
+            8
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            10,
+            4,
+            8
+          ],
+          "texture": "#warped",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 252,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    }
+  ]
+}

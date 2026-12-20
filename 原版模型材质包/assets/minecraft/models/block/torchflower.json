@@ -73,6 +73,16 @@
           ],
           "texture": "#blossom"
         }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
       }
     },
     {
@@ -142,6 +152,16 @@
           ],
           "texture": "#blossom"
         }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
       }
     },
     {
@@ -211,6 +231,16 @@
           ],
           "texture": "#blossom"
         }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
       }
     },
     {
@@ -280,6 +310,16 @@
           ],
           "texture": "#blossom"
         }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
       }
     },
     {

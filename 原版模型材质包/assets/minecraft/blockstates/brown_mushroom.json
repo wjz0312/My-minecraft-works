@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/brown_mushroom"
+      },
+      {
+        "model": "minecraft:block/brown_mushroom_36"
+      },
+      {
+        "model": "minecraft:block/brown_mushroom_72"
+      },
+      {
+        "model": "minecraft:block/brown_mushroom_90"
+      },
+      {
+        "model": "minecraft:block/brown_mushroom_108"
+      },
+      {
+        "model": "minecraft:block/brown_mushroom_144"
+      },
+      {
+        "model": "minecraft:block/brown_mushroom_180"
+      },
+      {
+        "model": "minecraft:block/brown_mushroom_216"
+      },
+      {
+        "model": "minecraft:block/brown_mushroom_252"
+      },
+      {
+        "model": "minecraft:block/brown_mushroom_270"
+      },
+      {
+        "model": "minecraft:block/brown_mushroom_288"
+      },
+      {
+        "model": "minecraft:block/brown_mushroom_324"
+      }
+    ]
+  }
+}

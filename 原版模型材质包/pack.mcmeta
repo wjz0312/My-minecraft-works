@@ -1,8 +1,7 @@
 {
   "pack": {
     "description": {
-      "text": "§7详见§fLICENSE.txt \n§7Made by §bwjz0312 & Crystalskies0926",
-      "bold": true
+      "text": "§7模型优化 v0.1 §8· §f原版风格 3D 模型扩展\n§f甘蔗 / 树叶 / 树苗盆栽 / 甜浆果丛 / 下界菌 / 火把花 / 下界苗 / 下界菌索 / 蘑菇\n§b已适配 Minecraft 1.21.11\n§7Made by §bwjz0312 & Crystalskies0926\n§8详情与授权见 LICENSE.txt"
     },
     "min_format": 75.0,
     "max_format": 999.0

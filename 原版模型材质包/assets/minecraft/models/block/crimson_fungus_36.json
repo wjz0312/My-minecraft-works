@@ -1,0 +1,434 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/crimson_fungus",
+    "crimson": "minecraft:block/crimson_fungus"
+  },
+  "elements": [
+    {
+      "name": "stem",
+      "from": [
+        7,
+        0,
+        7
+      ],
+      "to": [
+        9,
+        5,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            11,
+            9,
+            16
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            9,
+            11,
+            7,
+            16
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            9,
+            11,
+            7,
+            16
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            7,
+            11,
+            9,
+            16
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            7,
+            11,
+            9,
+            13
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            7,
+            14,
+            9,
+            16
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 36,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    },
+    {
+      "name": "cap_lower",
+      "from": [
+        4,
+        5,
+        4
+      ],
+      "to": [
+        12,
+        7,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            8,
+            12,
+            10
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            8,
+            4,
+            10
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            12,
+            8,
+            4,
+            10
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            4,
+            8,
+            12,
+            10
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            4,
+            8,
+            12,
+            10
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 36,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    },
+    {
+      "name": "cap_lower_top_1",
+      "from": [
+        4,
+        7,
+        4
+      ],
+      "to": [
+        12,
+        7,
+        6
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            8,
+            12,
+            10
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            4,
+            8,
+            12,
+            10
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 36,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    },
+    {
+      "name": "cap_lower_top_2",
+      "from": [
+        4,
+        7,
+        6
+      ],
+      "to": [
+        12,
+        7,
+        8
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            12,
+            10,
+            4,
+            8
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            10,
+            4,
+            8
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 36,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    },
+    {
+      "name": "cap_lower_top_3",
+      "from": [
+        4,
+        7,
+        8
+      ],
+      "to": [
+        12,
+        7,
+        10
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            8,
+            12,
+            10
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            4,
+            8,
+            12,
+            10
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 36,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    },
+    {
+      "name": "cap_lower_top_4",
+      "from": [
+        4,
+        7,
+        10
+      ],
+      "to": [
+        12,
+        7,
+        12
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            12,
+            10,
+            4,
+            8
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            10,
+            4,
+            8
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 36,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    },
+    {
+      "name": "cap_upper",
+      "from": [
+        6,
+        7,
+        6
+      ],
+      "to": [
+        10,
+        9,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            5,
+            9,
+            7
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            9,
+            5,
+            5,
+            7
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            9,
+            5,
+            5,
+            7
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            5,
+            5,
+            9,
+            7
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            4,
+            10,
+            8
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            5,
+            5,
+            9,
+            7
+          ],
+          "texture": "#crimson",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "angle": 36,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": false
+      }
+    }
+  ]
+}
