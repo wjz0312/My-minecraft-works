@@ -1,0 +1,563 @@
+{
+  "parent": "minecraft:block/block",
+  "gui_light": "side",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        3.0,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        3.0,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  },
+  "textures": {
+    "particle": "minecraft:item/sweet_berries",
+    "berry": "minecraft:item/sweet_berries",
+    "leaf": "minecraft:item/sweet_berries"
+  },
+  "elements": [
+    {
+      "name": "leaf_left",
+      "from": [
+        2.0,
+        5.05,
+        5.0
+      ],
+      "to": [
+        8.0,
+        5.05,
+        11.0
+      ],
+      "rotation": {
+        "origin": [
+          8.0,
+          5.05,
+          8.0
+        ],
+        "axis": "z",
+        "angle": 14.0,
+        "rescale": false
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            2,
+            5,
+            5,
+            9
+          ],
+          "texture": "#leaf"
+        },
+        "down": {
+          "uv": [
+            2,
+            5,
+            5,
+            9
+          ],
+          "texture": "#leaf"
+        }
+      }
+    },
+    {
+      "name": "leaf_right",
+      "from": [
+        8.0,
+        5.05,
+        5.0
+      ],
+      "to": [
+        14.0,
+        5.05,
+        11.0
+      ],
+      "rotation": {
+        "origin": [
+          8.0,
+          5.05,
+          8.0
+        ],
+        "axis": "z",
+        "angle": -11.0,
+        "rescale": false
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            11,
+            9,
+            14,
+            13
+          ],
+          "texture": "#leaf"
+        },
+        "down": {
+          "uv": [
+            11,
+            9,
+            14,
+            13
+          ],
+          "texture": "#leaf"
+        }
+      }
+    },
+    {
+      "name": "leaf_front",
+      "from": [
+        5.0,
+        5.05,
+        2.0
+      ],
+      "to": [
+        11.0,
+        5.05,
+        8.0
+      ],
+      "rotation": {
+        "origin": [
+          8.0,
+          5.05,
+          8.0
+        ],
+        "axis": "x",
+        "angle": -9.0,
+        "rescale": false
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            2,
+            5,
+            5,
+            9
+          ],
+          "texture": "#leaf"
+        },
+        "down": {
+          "uv": [
+            2,
+            5,
+            5,
+            9
+          ],
+          "texture": "#leaf"
+        }
+      }
+    },
+    {
+      "name": "leaf_back",
+      "from": [
+        5.0,
+        5.05,
+        8.0
+      ],
+      "to": [
+        11.0,
+        5.05,
+        14.0
+      ],
+      "rotation": {
+        "origin": [
+          8.0,
+          5.05,
+          8.0
+        ],
+        "axis": "x",
+        "angle": 12.0,
+        "rescale": false
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            5,
+            5,
+            2,
+            9
+          ],
+          "texture": "#leaf"
+        },
+        "down": {
+          "uv": [
+            5,
+            5,
+            2,
+            9
+          ],
+          "texture": "#leaf"
+        }
+      }
+    },
+    {
+      "name": "berry_base_left",
+      "from": [
+        5.1,
+        5.0,
+        5.1
+      ],
+      "to": [
+        8.1,
+        8.0,
+        8.1
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            2,
+            9,
+            5
+          ],
+          "texture": "#berry"
+        },
+        "south": {
+          "uv": [
+            6,
+            2,
+            9,
+            5
+          ],
+          "texture": "#berry"
+        },
+        "east": {
+          "uv": [
+            6,
+            2,
+            9,
+            5
+          ],
+          "texture": "#berry"
+        },
+        "west": {
+          "uv": [
+            6,
+            2,
+            9,
+            5
+          ],
+          "texture": "#berry"
+        },
+        "up": {
+          "uv": [
+            6,
+            2,
+            9,
+            5
+          ],
+          "texture": "#berry"
+        },
+        "down": {
+          "uv": [
+            6,
+            2,
+            9,
+            5
+          ],
+          "texture": "#berry"
+        }
+      }
+    },
+    {
+      "name": "berry_base_right",
+      "from": [
+        7.9,
+        5.0,
+        5.1
+      ],
+      "to": [
+        10.9,
+        8.0,
+        8.1
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "south": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "east": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "west": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "up": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "down": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        }
+      }
+    },
+    {
+      "name": "berry_base_back",
+      "from": [
+        6.5,
+        5.0,
+        7.7
+      ],
+      "to": [
+        9.5,
+        8.0,
+        10.7
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            11,
+            5,
+            14,
+            8
+          ],
+          "texture": "#berry"
+        },
+        "south": {
+          "uv": [
+            11,
+            5,
+            14,
+            8
+          ],
+          "texture": "#berry"
+        },
+        "east": {
+          "uv": [
+            11,
+            5,
+            14,
+            8
+          ],
+          "texture": "#berry"
+        },
+        "west": {
+          "uv": [
+            11,
+            5,
+            14,
+            8
+          ],
+          "texture": "#berry"
+        },
+        "up": {
+          "uv": [
+            11,
+            5,
+            14,
+            8
+          ],
+          "texture": "#berry"
+        },
+        "down": {
+          "uv": [
+            11,
+            5,
+            14,
+            8
+          ],
+          "texture": "#berry"
+        }
+      }
+    },
+    {
+      "name": "berry_top",
+      "from": [
+        6.5,
+        8.0,
+        5.97
+      ],
+      "to": [
+        9.5,
+        11.0,
+        8.97
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            3,
+            8,
+            6
+          ],
+          "texture": "#berry"
+        },
+        "south": {
+          "uv": [
+            5,
+            3,
+            8,
+            6
+          ],
+          "texture": "#berry"
+        },
+        "east": {
+          "uv": [
+            5,
+            3,
+            8,
+            6
+          ],
+          "texture": "#berry"
+        },
+        "west": {
+          "uv": [
+            5,
+            3,
+            8,
+            6
+          ],
+          "texture": "#berry"
+        },
+        "up": {
+          "uv": [
+            5,
+            3,
+            8,
+            6
+          ],
+          "texture": "#berry"
+        },
+        "down": {
+          "uv": [
+            5,
+            3,
+            8,
+            6
+          ],
+          "texture": "#berry"
+        }
+      }
+    }
+  ]
+}

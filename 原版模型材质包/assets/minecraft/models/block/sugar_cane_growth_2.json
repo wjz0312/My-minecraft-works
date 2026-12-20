@@ -1,0 +1,2165 @@
+{
+  "format_version": "1.9.0",
+  "credit": "Made with Blockbench",
+  "parent": "minecraft:block/tinted_cross",
+  "textures": {
+    "0": "block/sugar_cane",
+    "particle": "block/sugar_cane"
+  },
+  "elements": [
+    {
+      "name": "stalk_01_zhuti",
+      "from": [
+        13.248,
+        0,
+        6.953
+      ],
+      "to": [
+        15.248,
+        15.0,
+        8.953
+      ],
+      "rotation": {
+        "origin": [
+          14.248,
+          0,
+          7.953
+        ],
+        "axis": "y",
+        "angle": -86.7,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            0,
+            3,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            1,
+            0,
+            3,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            1,
+            0,
+            3,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            0,
+            3,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_01_jie_1",
+      "from": [
+        13.048,
+        12.0,
+        6.753
+      ],
+      "to": [
+        15.448,
+        13.0,
+        9.153
+      ],
+      "rotation": {
+        "origin": [
+          14.248,
+          0,
+          7.953
+        ],
+        "axis": "y",
+        "angle": -86.7,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_01_jie_2",
+      "from": [
+        13.048,
+        7.0,
+        6.753
+      ],
+      "to": [
+        15.448,
+        8.0,
+        9.153
+      ],
+      "rotation": {
+        "origin": [
+          14.248,
+          0,
+          7.953
+        ],
+        "axis": "y",
+        "angle": -86.7,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            3,
+            9
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            3,
+            9
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            3,
+            9
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            3,
+            9
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            3,
+            9
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            3,
+            9
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_02_zhuti",
+      "from": [
+        11.002,
+        0,
+        11.008
+      ],
+      "to": [
+        13.002,
+        14.0,
+        13.008
+      ],
+      "rotation": {
+        "origin": [
+          12.002,
+          0,
+          12.008
+        ],
+        "axis": "y",
+        "angle": 135.6,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            0,
+            7,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            5,
+            0,
+            7,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            5,
+            0,
+            7,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            5,
+            0,
+            7,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            5,
+            0,
+            7,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            5,
+            0,
+            7,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_02_jie_1",
+      "from": [
+        10.802,
+        11.0,
+        10.808
+      ],
+      "to": [
+        13.202,
+        12.0,
+        13.208
+      ],
+      "rotation": {
+        "origin": [
+          12.002,
+          0,
+          12.008
+        ],
+        "axis": "y",
+        "angle": 135.6,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            4,
+            8,
+            5
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            5,
+            4,
+            8,
+            5
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            5,
+            4,
+            8,
+            5
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            5,
+            4,
+            8,
+            5
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            5,
+            4,
+            8,
+            5
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            5,
+            4,
+            8,
+            5
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_02_jie_2",
+      "from": [
+        10.802,
+        6.0,
+        10.808
+      ],
+      "to": [
+        13.202,
+        7.0,
+        13.208
+      ],
+      "rotation": {
+        "origin": [
+          12.002,
+          0,
+          12.008
+        ],
+        "axis": "y",
+        "angle": 135.6,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            10,
+            7,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            4,
+            10,
+            7,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            4,
+            10,
+            7,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            4,
+            10,
+            7,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            4,
+            10,
+            7,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            4,
+            10,
+            7,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_03_zhuti",
+      "from": [
+        6.989,
+        0,
+        13.292
+      ],
+      "to": [
+        8.989,
+        16.0,
+        15.292
+      ],
+      "rotation": {
+        "origin": [
+          7.989,
+          0,
+          14.292
+        ],
+        "axis": "y",
+        "angle": 164.1,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            0,
+            11,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            9,
+            0,
+            11,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            9,
+            0,
+            11,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            9,
+            0,
+            11,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            9,
+            0,
+            11,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            9,
+            0,
+            11,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_03_jie_1",
+      "from": [
+        6.789,
+        13.0,
+        13.092
+      ],
+      "to": [
+        9.189,
+        14.0,
+        15.492
+      ],
+      "rotation": {
+        "origin": [
+          7.989,
+          0,
+          14.292
+        ],
+        "axis": "y",
+        "angle": 164.1,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            2,
+            12,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            9,
+            2,
+            12,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            9,
+            2,
+            12,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            9,
+            2,
+            12,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            9,
+            2,
+            12,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            9,
+            2,
+            12,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_03_jie_2",
+      "from": [
+        6.789,
+        7.0,
+        13.092
+      ],
+      "to": [
+        9.189,
+        8.0,
+        15.492
+      ],
+      "rotation": {
+        "origin": [
+          7.989,
+          0,
+          14.292
+        ],
+        "axis": "y",
+        "angle": 164.1,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            10,
+            11,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            8,
+            10,
+            11,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            8,
+            10,
+            11,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            8,
+            10,
+            11,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            8,
+            10,
+            11,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            10,
+            11,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_04_zhuti",
+      "from": [
+        2.927,
+        0,
+        10.965
+      ],
+      "to": [
+        4.927,
+        13.0,
+        12.965
+      ],
+      "rotation": {
+        "origin": [
+          3.927,
+          0,
+          11.965
+        ],
+        "axis": "y",
+        "angle": 45.9,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            13,
+            0,
+            15,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            13,
+            0,
+            15,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            13,
+            0,
+            15,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            13,
+            0,
+            15,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            13,
+            0,
+            15,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            13,
+            0,
+            15,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_04_jie_1",
+      "from": [
+        2.727,
+        10.0,
+        10.765
+      ],
+      "to": [
+        5.127,
+        11.0,
+        13.165
+      ],
+      "rotation": {
+        "origin": [
+          3.927,
+          0,
+          11.965
+        ],
+        "axis": "y",
+        "angle": 45.9,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            13,
+            6,
+            16,
+            7
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            13,
+            6,
+            16,
+            7
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            13,
+            6,
+            16,
+            7
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            13,
+            6,
+            16,
+            7
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            13,
+            6,
+            16,
+            7
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            13,
+            6,
+            16,
+            7
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_04_jie_2",
+      "from": [
+        2.727,
+        6.0,
+        10.765
+      ],
+      "to": [
+        5.127,
+        7.0,
+        13.165
+      ],
+      "rotation": {
+        "origin": [
+          3.927,
+          0,
+          11.965
+        ],
+        "axis": "y",
+        "angle": 45.9,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            13,
+            15,
+            14
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            13,
+            15,
+            14
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            12,
+            13,
+            15,
+            14
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            13,
+            15,
+            14
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            12,
+            13,
+            15,
+            14
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            13,
+            15,
+            14
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_05_zhuti",
+      "from": [
+        0.791,
+        0,
+        6.984
+      ],
+      "to": [
+        2.791,
+        15.0,
+        8.984
+      ],
+      "rotation": {
+        "origin": [
+          1.791,
+          0,
+          7.984
+        ],
+        "axis": "y",
+        "angle": 81.7,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            0,
+            7,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            5,
+            0,
+            7,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            5,
+            0,
+            7,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            5,
+            0,
+            7,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            5,
+            0,
+            7,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            5,
+            0,
+            7,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_05_jie_1",
+      "from": [
+        0.591,
+        12.0,
+        6.784
+      ],
+      "to": [
+        2.991,
+        13.0,
+        9.184
+      ],
+      "rotation": {
+        "origin": [
+          1.791,
+          0,
+          7.984
+        ],
+        "axis": "y",
+        "angle": 81.7,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            4,
+            8,
+            5
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            5,
+            4,
+            8,
+            5
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            5,
+            4,
+            8,
+            5
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            5,
+            4,
+            8,
+            5
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            5,
+            4,
+            8,
+            5
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            5,
+            4,
+            8,
+            5
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_05_jie_2",
+      "from": [
+        0.591,
+        7.0,
+        6.784
+      ],
+      "to": [
+        2.991,
+        8.0,
+        9.184
+      ],
+      "rotation": {
+        "origin": [
+          1.791,
+          0,
+          7.984
+        ],
+        "axis": "y",
+        "angle": 81.7,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            10,
+            7,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            4,
+            10,
+            7,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            4,
+            10,
+            7,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            4,
+            10,
+            7,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            4,
+            10,
+            7,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            4,
+            10,
+            7,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_06_zhuti",
+      "from": [
+        2.978,
+        0,
+        3.068
+      ],
+      "to": [
+        4.978,
+        12.0,
+        5.068
+      ],
+      "rotation": {
+        "origin": [
+          3.978,
+          0,
+          4.068
+        ],
+        "axis": "y",
+        "angle": -30.4,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            0,
+            11,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            9,
+            0,
+            11,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            9,
+            0,
+            11,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            9,
+            0,
+            11,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            9,
+            0,
+            11,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            9,
+            0,
+            11,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_06_jie_1",
+      "from": [
+        2.778,
+        9.0,
+        2.868
+      ],
+      "to": [
+        5.178,
+        10.0,
+        5.268
+      ],
+      "rotation": {
+        "origin": [
+          3.978,
+          0,
+          4.068
+        ],
+        "axis": "y",
+        "angle": -30.4,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            2,
+            12,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            9,
+            2,
+            12,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            9,
+            2,
+            12,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            9,
+            2,
+            12,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            9,
+            2,
+            12,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            9,
+            2,
+            12,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_06_jie_2",
+      "from": [
+        2.778,
+        5.0,
+        2.868
+      ],
+      "to": [
+        5.178,
+        6.0,
+        5.268
+      ],
+      "rotation": {
+        "origin": [
+          3.978,
+          0,
+          4.068
+        ],
+        "axis": "y",
+        "angle": -30.4,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            8,
+            10,
+            11,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            8,
+            10,
+            11,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            8,
+            10,
+            11,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            8,
+            10,
+            11,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            8,
+            10,
+            11,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            10,
+            11,
+            11
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_07_zhuti",
+      "from": [
+        7.017,
+        0,
+        0.789
+      ],
+      "to": [
+        9.017,
+        16.0,
+        2.789
+      ],
+      "rotation": {
+        "origin": [
+          8.017,
+          0,
+          1.789
+        ],
+        "axis": "y",
+        "angle": 13.9,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            13,
+            0,
+            15,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            13,
+            0,
+            15,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            13,
+            0,
+            15,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            13,
+            0,
+            15,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            13,
+            0,
+            15,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            13,
+            0,
+            15,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_07_jie_1",
+      "from": [
+        6.817,
+        13.0,
+        0.589
+      ],
+      "to": [
+        9.217,
+        14.0,
+        2.989
+      ],
+      "rotation": {
+        "origin": [
+          8.017,
+          0,
+          1.789
+        ],
+        "axis": "y",
+        "angle": 13.9,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            13,
+            6,
+            16,
+            7
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            13,
+            6,
+            16,
+            7
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            13,
+            6,
+            16,
+            7
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            13,
+            6,
+            16,
+            7
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            13,
+            6,
+            16,
+            7
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            13,
+            6,
+            16,
+            7
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_07_jie_2",
+      "from": [
+        6.817,
+        7.0,
+        0.589
+      ],
+      "to": [
+        9.217,
+        8.0,
+        2.989
+      ],
+      "rotation": {
+        "origin": [
+          8.017,
+          0,
+          1.789
+        ],
+        "axis": "y",
+        "angle": 13.9,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            12,
+            13,
+            15,
+            14
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            13,
+            15,
+            14
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            12,
+            13,
+            15,
+            14
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            13,
+            15,
+            14
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            12,
+            13,
+            15,
+            14
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            12,
+            13,
+            15,
+            14
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_08_zhuti",
+      "from": [
+        11.023,
+        0,
+        2.989
+      ],
+      "to": [
+        13.023,
+        14.0,
+        4.989
+      ],
+      "rotation": {
+        "origin": [
+          12.023,
+          0,
+          3.989
+        ],
+        "axis": "y",
+        "angle": -150.2,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            0,
+            3,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            1,
+            0,
+            3,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            1,
+            0,
+            3,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            0,
+            3,
+            16
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            3,
+            2
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_08_jie_1",
+      "from": [
+        10.823,
+        11.0,
+        2.789
+      ],
+      "to": [
+        13.223,
+        12.0,
+        5.189
+      ],
+      "rotation": {
+        "origin": [
+          12.023,
+          0,
+          3.989
+        ],
+        "axis": "y",
+        "angle": -150.2,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            1,
+            2,
+            4,
+            3
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "stalk_08_jie_2",
+      "from": [
+        10.823,
+        6.0,
+        2.789
+      ],
+      "to": [
+        13.223,
+        7.0,
+        5.189
+      ],
+      "rotation": {
+        "origin": [
+          12.023,
+          0,
+          3.989
+        ],
+        "axis": "y",
+        "angle": -150.2,
+        "rescale": false
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            3,
+            9
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            3,
+            9
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            3,
+            9
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            3,
+            9
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            3,
+            9
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            8,
+            3,
+            9
+          ],
+          "texture": "#0",
+          "tintindex": 0
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "zhuzi1",
+      "origin": [
+        14.248,
+        0,
+        7.953
+      ],
+      "color": 0,
+      "children": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "zhuzi2",
+      "origin": [
+        12.002,
+        0,
+        12.008
+      ],
+      "color": 0,
+      "children": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "zhuzi3",
+      "origin": [
+        7.989,
+        0,
+        14.292
+      ],
+      "color": 0,
+      "children": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "name": "zhuzi4",
+      "origin": [
+        3.927,
+        0,
+        11.965
+      ],
+      "color": 0,
+      "children": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "name": "zhuzi5",
+      "origin": [
+        1.791,
+        0,
+        7.984
+      ],
+      "color": 0,
+      "children": [
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "name": "zhuzi6",
+      "origin": [
+        3.978,
+        0,
+        4.068
+      ],
+      "color": 0,
+      "children": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "name": "zhuzi7",
+      "origin": [
+        8.017,
+        0,
+        1.789
+      ],
+      "color": 0,
+      "children": [
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "name": "zhuzi8",
+      "origin": [
+        12.023,
+        0,
+        3.989
+      ],
+      "color": 0,
+      "children": [
+        21,
+        22,
+        23
+      ]
+    }
+  ]
+}

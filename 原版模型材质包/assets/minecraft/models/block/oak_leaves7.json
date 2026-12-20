@@ -1,0 +1,6 @@
+{
+  "parent": "plant3d:block/leaves7",
+  "textures": {
+    "all": "minecraft:block/oak_leaves"
+  }
+}
