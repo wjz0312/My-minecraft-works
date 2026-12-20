@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/door_example",
+  "textures": {
+    "top": "minecraft:block/bamboo_door_top",
+    "bottom": "minecraft:block/bamboo_door_bottom"
+  }
+}

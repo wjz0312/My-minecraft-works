@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/lantern",
+  "textures": {
+    "layer0": "minecraft:block/oxidized_copper_lantern"
+  }
+}

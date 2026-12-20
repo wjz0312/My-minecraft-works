@@ -1,0 +1,74 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"particle": "#top"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [3, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 3, 16], "texture": "#top", "cullface": "north"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#top"},
+				"south": {"uv": [0, 0, 3, 16], "texture": "#top", "cullface": "south"},
+				"west": {"uv": [16, 0, 0, 16], "texture": "#top", "cullface": "west"},
+				"up": {"uv": [0, 3, 16, 0], "rotation": 270, "texture": "#top", "cullface": "up"}
+			}
+		},
+		{
+			"from": [0, 5, 13],
+			"to": [3, 8, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 5, 13]},
+			"faces": {
+				"north": {"uv": [0, 0, 3, 3], "texture": "#top"},
+				"south": {"uv": [0, 0, 3, 3], "texture": "#top"},
+				"up": {"uv": [0, 0, 3, 4], "texture": "#top"},
+				"down": {"uv": [0, 0, 3, 4], "texture": "#top"}
+			}
+		},
+		{
+			"from": [0, 5, 7],
+			"to": [3, 8, 3],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 5, 7]},
+			"faces": {
+				"north": {"uv": [0, 0, 3, 3], "texture": "#top"},
+				"south": {"uv": [0, 0, 3, 3], "texture": "#top"},
+				"up": {"uv": [0, 0, 3, 4], "texture": "#top"},
+				"down": {"uv": [0, 0, 3, 4], "texture": "#top"}
+			}
+		},
+		{
+			"from": [0, 10, 13],
+			"to": [3, 13, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 10, 13]},
+			"faces": {
+				"north": {"uv": [0, 0, 3, 3], "texture": "#top"},
+				"south": {"uv": [0, 0, 3, 3], "texture": "#top"},
+				"up": {"uv": [0, 0, 3, 4], "texture": "#top"},
+				"down": {"uv": [0, 0, 3, 4], "texture": "#top"}
+			}
+		},
+		{
+			"from": [0, 10, 7],
+			"to": [3, 13, 3],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 10, 7]},
+			"faces": {
+				"north": {"uv": [0, 0, 3, 3], "texture": "#top"},
+				"south": {"uv": [0, 0, 3, 3], "texture": "#top"},
+				"up": {"uv": [0, 0, 3, 4], "texture": "#top"},
+				"down": {"uv": [0, 0, 3, 4], "texture": "#top"}
+			}
+		}
+	],
+	"groups": [
+		0,
+		{
+			"name": "group",
+			"origin": [0, 5, 13],
+			"scope": 0,
+			"color": 0,
+			"children": [1, 2, 3, 4]
+		}
+	]
+}

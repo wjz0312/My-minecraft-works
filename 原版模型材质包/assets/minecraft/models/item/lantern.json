@@ -1,0 +1,61 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:item/generated",
+	"texture_size": [16, 16],
+	"textures": {
+		"layer0": "minecraft:block/lantern"
+	},
+	"elements": [
+		{
+			"from": [5, 2, 5],
+			"to": [11, 9, 11],
+			"rotation": {"x": 23.91199, "y": -57.72524, "z": -20.55024, "origin": [8, 7, 8]},
+			"faces": {
+				"north": {"uv": [0, 2, 6, 9], "texture": "#layer0"},
+				"east": {"uv": [0, 2, 6, 9], "texture": "#layer0"},
+				"south": {"uv": [0, 2, 6, 9], "texture": "#layer0"},
+				"west": {"uv": [0, 2, 6, 9], "texture": "#layer0"},
+				"up": {"uv": [0, 9, 6, 15], "texture": "#layer0"},
+				"down": {"uv": [0, 9, 6, 15], "texture": "#layer0", "cullface": "down"}
+			}
+		},
+		{
+			"from": [6, 9, 6],
+			"to": [10, 11, 10],
+			"rotation": {"x": 23.91199, "y": -57.72524, "z": -20.55024, "origin": [8, 7, 8]},
+			"faces": {
+				"north": {"uv": [1, 0, 5, 2], "texture": "#layer0"},
+				"east": {"uv": [1, 0, 5, 2], "texture": "#layer0"},
+				"south": {"uv": [1, 0, 5, 2], "texture": "#layer0"},
+				"west": {"uv": [1, 0, 5, 2], "texture": "#layer0"},
+				"up": {"uv": [1, 10, 5, 14], "texture": "#layer0"}
+			}
+		},
+		{
+			"from": [6.5, 11, 8],
+			"to": [9.5, 13, 8],
+			"shade_direction_override": "up",
+			"rotation": {"x": 12.92638, "y": -14.63639, "z": -3.31914, "origin": [8, 7, 8]},
+			"faces": {
+				"north": {"uv": [14, 1, 11, 3], "texture": "#layer0"},
+				"south": {"uv": [11, 1, 14, 3], "texture": "#layer0"}
+			}
+		},
+		{
+			"from": [8, 11, 6.5],
+			"to": [8, 13, 9.5],
+			"shade_direction_override": "up",
+			"rotation": {"x": 12.92638, "y": -14.63639, "z": -3.31914, "origin": [8, 7, 8]},
+			"faces": {
+				"east": {"uv": [11, 10, 14, 12], "texture": "#layer0"},
+				"west": {"uv": [14, 10, 11, 12], "texture": "#layer0"}
+			}
+		}
+	],
+	"display": {
+		"firstperson_righthand": {
+			"translation": [6.75, 3.25, -4.5]
+		}
+	}
+}

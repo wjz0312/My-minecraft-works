@@ -1,0 +1,10 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/door_top_left_4x",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "block/oak_door_top",
+		"top": "block/oak_door_top"
+	}
+}
