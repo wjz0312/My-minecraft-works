@@ -1,0 +1,1136 @@
+{
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "minecraft:block/sweet_berry_bush_stage3",
+		"cross": "minecraft:block/sweet_berry_bush_stage3",
+		"berry": "minecraft:block/sweet_berry_bush_stage3_berries"
+	},
+	"elements": [
+		{
+			"from": [
+				0.8,
+				0,
+				8
+			],
+			"to": [
+				15.2,
+				16,
+				8
+			],
+			"rotation": {
+				"origin": [
+					8,
+					8,
+					8
+				],
+				"axis": "y",
+				"angle": 45,
+				"rescale": true
+			},
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					],
+					"texture": "#cross"
+				},
+				"south": {
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					],
+					"texture": "#cross"
+				}
+			}
+		},
+		{
+			"from": [
+				8,
+				0,
+				0.8
+			],
+			"to": [
+				8,
+				16,
+				15.2
+			],
+			"rotation": {
+				"origin": [
+					8,
+					8,
+					8
+				],
+				"axis": "y",
+				"angle": 45,
+				"rescale": true
+			},
+			"shade": false,
+			"faces": {
+				"west": {
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					],
+					"texture": "#cross"
+				},
+				"east": {
+					"uv": [
+						0,
+						0,
+						16,
+						16
+					],
+					"texture": "#cross"
+				}
+			}
+		},
+		{
+			"name": "berry_1_a",
+			"from": [
+				2.51,
+				8.1,
+				2.51
+			],
+			"to": [
+				4.31,
+				9.9,
+				4.31
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						1,
+						6,
+						3,
+						8
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						1,
+						6,
+						3,
+						8
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						1,
+						6,
+						3,
+						8
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						1,
+						6,
+						3,
+						8
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						1,
+						6,
+						3,
+						8
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						1,
+						6,
+						3,
+						8
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					3.41,
+					9.0,
+					3.41
+				],
+				"axis": "y",
+				"angle": 22.5,
+				"rescale": false
+			}
+		},
+		{
+			"name": "berry_1_b",
+			"from": [
+				2.51,
+				8.1,
+				11.69
+			],
+			"to": [
+				4.31,
+				9.9,
+				13.49
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						1,
+						6,
+						3,
+						8
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						1,
+						6,
+						3,
+						8
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						1,
+						6,
+						3,
+						8
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						1,
+						6,
+						3,
+						8
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						1,
+						6,
+						3,
+						8
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						1,
+						6,
+						3,
+						8
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					3.41,
+					9.0,
+					12.59
+				],
+				"axis": "z",
+				"angle": -12.5,
+				"rescale": false
+			}
+		},
+		{
+			"name": "berry_2_a",
+			"from": [
+				4.04,
+				12.1,
+				4.04
+			],
+			"to": [
+				5.84,
+				13.9,
+				5.84
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						3,
+						2,
+						5,
+						4
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						3,
+						2,
+						5,
+						4
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						3,
+						2,
+						5,
+						4
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						3,
+						2,
+						5,
+						4
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						3,
+						2,
+						5,
+						4
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						3,
+						2,
+						5,
+						4
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					4.94,
+					13.0,
+					4.94
+				],
+				"axis": "y",
+				"angle": 45.0,
+				"rescale": false
+			}
+		},
+		{
+			"name": "berry_2_b",
+			"from": [
+				4.04,
+				12.1,
+				10.16
+			],
+			"to": [
+				5.84,
+				13.9,
+				11.96
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						3,
+						2,
+						5,
+						4
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						3,
+						2,
+						5,
+						4
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						3,
+						2,
+						5,
+						4
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						3,
+						2,
+						5,
+						4
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						3,
+						2,
+						5,
+						4
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						3,
+						2,
+						5,
+						4
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					4.94,
+					13.0,
+					11.06
+				],
+				"axis": "y",
+				"angle": -45.0,
+				"rescale": false
+			}
+		},
+		{
+			"name": "berry_3_a",
+			"from": [
+				4.085,
+				5.88,
+				4.085
+			],
+			"to": [
+				7.325,
+				9.12,
+				7.325
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						3,
+						7,
+						7,
+						10
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						3,
+						7,
+						7,
+						10
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						3,
+						7,
+						7,
+						10
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						3,
+						7,
+						7,
+						10
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						3,
+						7,
+						7,
+						10
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						3,
+						7,
+						7,
+						10
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					5.705,
+					7.5,
+					5.705
+				],
+				"axis": "z",
+				"angle": 9.0,
+				"rescale": false
+			}
+		},
+		{
+			"name": "berry_3_b",
+			"from": [
+				4.085,
+				5.88,
+				8.675
+			],
+			"to": [
+				7.325,
+				9.12,
+				11.915
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						3,
+						7,
+						7,
+						10
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						3,
+						7,
+						7,
+						10
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						3,
+						7,
+						7,
+						10
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						3,
+						7,
+						7,
+						10
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						3,
+						7,
+						7,
+						10
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						3,
+						7,
+						7,
+						10
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					5.705,
+					7.5,
+					10.295
+				],
+				"axis": "y",
+				"angle": -30.0,
+				"rescale": false
+			}
+		},
+		{
+			"name": "berry_4_a",
+			"from": [
+				7.1,
+				10.1,
+				7.1
+			],
+			"to": [
+				8.9,
+				11.9,
+				8.9
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						7,
+						4,
+						9,
+						6
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						7,
+						4,
+						9,
+						6
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						7,
+						4,
+						9,
+						6
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						7,
+						4,
+						9,
+						6
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						7,
+						4,
+						9,
+						6
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						7,
+						4,
+						9,
+						6
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					8.0,
+					11.0,
+					8.0
+				],
+				"axis": "y",
+				"angle": 30.0,
+				"rescale": false
+			}
+		},
+		{
+			"name": "berry_5_a",
+			"from": [
+				8.675,
+				3.88,
+				8.675
+			],
+			"to": [
+				11.915,
+				7.12,
+				11.915
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						9,
+						9,
+						13,
+						12
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						9,
+						9,
+						13,
+						12
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						9,
+						9,
+						13,
+						12
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						9,
+						9,
+						13,
+						12
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						9,
+						9,
+						13,
+						12
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						9,
+						9,
+						13,
+						12
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					10.295,
+					5.5,
+					10.295
+				],
+				"axis": "y",
+				"angle": 22.5,
+				"rescale": false
+			}
+		},
+		{
+			"name": "berry_5_b",
+			"from": [
+				8.675,
+				3.88,
+				4.085
+			],
+			"to": [
+				11.915,
+				7.12,
+				7.325
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						9,
+						9,
+						13,
+						12
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						9,
+						9,
+						13,
+						12
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						9,
+						9,
+						13,
+						12
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						9,
+						9,
+						13,
+						12
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						9,
+						9,
+						13,
+						12
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						9,
+						9,
+						13,
+						12
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					10.295,
+					5.5,
+					5.705
+				],
+				"axis": "y",
+				"angle": -22.5,
+				"rescale": false
+			}
+		},
+		{
+			"name": "berry_6_a",
+			"from": [
+				10.925,
+				11.1,
+				10.925
+			],
+			"to": [
+				12.725,
+				12.9,
+				12.725
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						12,
+						3,
+						14,
+						5
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						12,
+						3,
+						14,
+						5
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						12,
+						3,
+						14,
+						5
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						12,
+						3,
+						14,
+						5
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						12,
+						3,
+						14,
+						5
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						12,
+						3,
+						14,
+						5
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					11.825,
+					12.0,
+					11.825
+				],
+				"axis": "z",
+				"angle": 18.0,
+				"rescale": false
+			}
+		},
+		{
+			"name": "berry_6_b",
+			"from": [
+				10.925,
+				11.1,
+				3.275
+			],
+			"to": [
+				12.725,
+				12.9,
+				5.075
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						12,
+						3,
+						14,
+						5
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						12,
+						3,
+						14,
+						5
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						12,
+						3,
+						14,
+						5
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						12,
+						3,
+						14,
+						5
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						12,
+						3,
+						14,
+						5
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						12,
+						3,
+						14,
+						5
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					11.825,
+					12.0,
+					4.175
+				],
+				"axis": "y",
+				"angle": -45.0,
+				"rescale": false
+			}
+		},
+		{
+			"name": "berry_7_a",
+			"from": [
+				11.69,
+				6.1,
+				11.69
+			],
+			"to": [
+				13.49,
+				7.9,
+				13.49
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						13,
+						8,
+						15,
+						10
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						13,
+						8,
+						15,
+						10
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						13,
+						8,
+						15,
+						10
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						13,
+						8,
+						15,
+						10
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						13,
+						8,
+						15,
+						10
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						13,
+						8,
+						15,
+						10
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					12.59,
+					7.0,
+					12.59
+				],
+				"axis": "y",
+				"angle": 15.0,
+				"rescale": false
+			}
+		},
+		{
+			"name": "berry_7_b",
+			"from": [
+				11.69,
+				6.1,
+				2.51
+			],
+			"to": [
+				13.49,
+				7.9,
+				4.31
+			],
+			"shade": false,
+			"faces": {
+				"north": {
+					"uv": [
+						13,
+						8,
+						15,
+						10
+					],
+					"texture": "#berry"
+				},
+				"south": {
+					"uv": [
+						13,
+						8,
+						15,
+						10
+					],
+					"texture": "#berry"
+				},
+				"east": {
+					"uv": [
+						13,
+						8,
+						15,
+						10
+					],
+					"texture": "#berry"
+				},
+				"west": {
+					"uv": [
+						13,
+						8,
+						15,
+						10
+					],
+					"texture": "#berry"
+				},
+				"up": {
+					"uv": [
+						13,
+						8,
+						15,
+						10
+					],
+					"texture": "#berry"
+				},
+				"down": {
+					"uv": [
+						13,
+						8,
+						15,
+						10
+					],
+					"texture": "#berry"
+				}
+			},
+			"rotation": {
+				"origin": [
+					12.59,
+					7.0,
+					3.41
+				],
+				"axis": "z",
+				"angle": -9.0,
+				"rescale": false
+			}
+		}
+	]
+}

@@ -1,0 +1,372 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/torchflower",
+    "leaves": "minecraft:block/torchflower_leaves",
+    "blossom": "minecraft:block/torchflower_blossom"
+  },
+  "elements": [
+    {
+      "name": "blossom_lower_core",
+      "from": [
+        6.0,
+        8.0,
+        7.0
+      ],
+      "to": [
+        10.0,
+        12.0,
+        9.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.0,
+            4.0,
+            10.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "south": {
+          "uv": [
+            6.0,
+            4.0,
+            10.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            4.0,
+            8.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            4.0,
+            8.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "up": {
+          "uv": [
+            6.0,
+            4.0,
+            10.0,
+            6.0
+          ],
+          "texture": "#blossom"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            4.0,
+            10.0,
+            6.0
+          ],
+          "texture": "#blossom"
+        }
+      }
+    },
+    {
+      "name": "blossom_lower_front",
+      "from": [
+        7.0,
+        8.0,
+        6.0
+      ],
+      "to": [
+        9.0,
+        12.0,
+        7.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "south": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "east": {
+          "uv": [
+            7.0,
+            4.0,
+            8.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "west": {
+          "uv": [
+            7.0,
+            4.0,
+            8.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "up": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            5.0
+          ],
+          "texture": "#blossom"
+        },
+        "down": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            5.0
+          ],
+          "texture": "#blossom"
+        }
+      }
+    },
+    {
+      "name": "blossom_lower_back",
+      "from": [
+        7.0,
+        8.0,
+        9.0
+      ],
+      "to": [
+        9.0,
+        12.0,
+        10.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "south": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "east": {
+          "uv": [
+            7.0,
+            4.0,
+            8.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "west": {
+          "uv": [
+            7.0,
+            4.0,
+            8.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "up": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            5.0
+          ],
+          "texture": "#blossom"
+        },
+        "down": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            5.0
+          ],
+          "texture": "#blossom"
+        }
+      }
+    },
+    {
+      "name": "blossom_upper",
+      "from": [
+        7.0,
+        12.0,
+        7.0
+      ],
+      "to": [
+        9.0,
+        14.0,
+        9.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.0,
+            2.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#blossom"
+        },
+        "south": {
+          "uv": [
+            7.0,
+            2.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#blossom"
+        },
+        "east": {
+          "uv": [
+            7.0,
+            2.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#blossom"
+        },
+        "west": {
+          "uv": [
+            7.0,
+            2.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#blossom"
+        },
+        "up": {
+          "uv": [
+            7.0,
+            2.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#blossom"
+        },
+        "down": {
+          "uv": [
+            7.0,
+            2.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#blossom"
+        }
+      }
+    },
+    {
+      "name": "torchflower_leaves_1",
+      "from": [
+        0.8,
+        0,
+        8
+      ],
+      "to": [
+        15.2,
+        16,
+        8
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": true
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#leaves"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#leaves"
+        }
+      }
+    },
+    {
+      "name": "torchflower_leaves_2",
+      "from": [
+        8,
+        0,
+        0.8
+      ],
+      "to": [
+        8,
+        16,
+        15.2
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": true
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#leaves"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#leaves"
+        }
+      }
+    }
+  ]
+}

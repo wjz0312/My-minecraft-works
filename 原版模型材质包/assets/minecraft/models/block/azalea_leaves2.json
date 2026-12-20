@@ -1,0 +1,6 @@
+{
+  "parent": "plant3d:block/leaves_notint2",
+  "textures": {
+    "all": "minecraft:block/azalea_leaves"
+  }
+}

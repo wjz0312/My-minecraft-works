@@ -1,0 +1,19 @@
+{
+  "targets": [
+    "minecraft:sugar_cane"
+  ],
+  "default_model_overrides": [
+    {
+      "model": "minecraft:block/sugar_cane",
+      "conditions": {
+        "type": "fusion:match_block",
+        "block": "minecraft:sugar_cane",
+        "offset": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  ]
+}

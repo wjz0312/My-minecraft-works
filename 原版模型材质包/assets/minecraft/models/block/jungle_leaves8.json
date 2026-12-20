@@ -1,0 +1,6 @@
+{
+  "parent": "plant3d:block/leaves8",
+  "textures": {
+    "all": "minecraft:block/jungle_leaves"
+  }
+}

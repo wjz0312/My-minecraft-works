@@ -1,0 +1,246 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/flowering_azalea_leaves1"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves1",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves1",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves1",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves2"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves2",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves2",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves2",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves3"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves3",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves3",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves3",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves4"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves4",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves4",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves4",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves5"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves5",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves5",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves5",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves6"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves6",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves6",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves6",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves7"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves7",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves7",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves7",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves8"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves8",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves8",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves8",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves9"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves9",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves9",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves9",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves10"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves10",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves10",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves10",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves11"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves11",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves11",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves11",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves12"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves12",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves12",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves12",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves13"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves13",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves13",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves13",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves14"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves14",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves14",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves14",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves15"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves15",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves15",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves15",
+        "y": 270
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves16"
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves16",
+        "y": 90
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves16",
+        "y": 180
+      },
+      {
+        "model": "minecraft:block/flowering_azalea_leaves16",
+        "y": 270
+      }
+    ]
+  }
+}

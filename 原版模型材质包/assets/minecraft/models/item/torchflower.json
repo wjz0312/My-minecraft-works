@@ -1,0 +1,786 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "block/flower_pot",
+    "flowerpot": "block/flower_pot",
+    "dirt": "block/dirt",
+    "blossom": "block/torchflower_blossom",
+    "leaves": "block/torchflower_leaves"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    },
+    "on_shelf": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.6,
+        0
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.6,
+        0
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        4.0,
+        0
+      ],
+      "scale": [
+        0.58,
+        0.58,
+        0.58
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        4.0,
+        0
+      ],
+      "scale": [
+        0.58,
+        0.58,
+        0.58
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        4.5,
+        0,
+        4.5
+      ],
+      "to": [
+        5.5,
+        5,
+        11.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            5,
+            5,
+            6,
+            11
+          ],
+          "texture": "#flowerpot",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            5,
+            5,
+            6,
+            11
+          ],
+          "texture": "#flowerpot"
+        },
+        "north": {
+          "uv": [
+            10,
+            10,
+            11,
+            16
+          ],
+          "texture": "#flowerpot"
+        },
+        "south": {
+          "uv": [
+            5,
+            10,
+            6,
+            16
+          ],
+          "texture": "#flowerpot"
+        },
+        "west": {
+          "uv": [
+            5,
+            10,
+            11,
+            16
+          ],
+          "texture": "#flowerpot"
+        },
+        "east": {
+          "uv": [
+            5,
+            10,
+            11,
+            16
+          ],
+          "texture": "#flowerpot"
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        0,
+        4.5
+      ],
+      "to": [
+        11.5,
+        5,
+        11.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            10,
+            5,
+            11,
+            11
+          ],
+          "texture": "#flowerpot",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            10,
+            5,
+            11,
+            11
+          ],
+          "texture": "#flowerpot"
+        },
+        "north": {
+          "uv": [
+            5,
+            10,
+            6,
+            16
+          ],
+          "texture": "#flowerpot"
+        },
+        "south": {
+          "uv": [
+            10,
+            10,
+            11,
+            16
+          ],
+          "texture": "#flowerpot"
+        },
+        "west": {
+          "uv": [
+            5,
+            10,
+            11,
+            16
+          ],
+          "texture": "#flowerpot"
+        },
+        "east": {
+          "uv": [
+            5,
+            10,
+            11,
+            16
+          ],
+          "texture": "#flowerpot"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        0,
+        4.5
+      ],
+      "to": [
+        10.5,
+        5,
+        5.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            6,
+            10,
+            10,
+            11
+          ],
+          "texture": "#flowerpot",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            6,
+            5,
+            10,
+            6
+          ],
+          "texture": "#flowerpot"
+        },
+        "north": {
+          "uv": [
+            6,
+            10,
+            10,
+            16
+          ],
+          "texture": "#flowerpot"
+        },
+        "south": {
+          "uv": [
+            6,
+            10,
+            10,
+            16
+          ],
+          "texture": "#flowerpot"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        0,
+        10.5
+      ],
+      "to": [
+        10.5,
+        5,
+        11.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            6,
+            5,
+            10,
+            6
+          ],
+          "texture": "#flowerpot",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            6,
+            10,
+            10,
+            11
+          ],
+          "texture": "#flowerpot"
+        },
+        "north": {
+          "uv": [
+            6,
+            10,
+            10,
+            16
+          ],
+          "texture": "#flowerpot"
+        },
+        "south": {
+          "uv": [
+            6,
+            10,
+            10,
+            16
+          ],
+          "texture": "#flowerpot"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        0,
+        5.5
+      ],
+      "to": [
+        10.5,
+        3,
+        10.5
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            6,
+            12,
+            10,
+            16
+          ],
+          "texture": "#flowerpot",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "texture": "#dirt"
+        }
+      }
+    },
+    {
+      "name": "blossom_lower_core",
+      "from": [
+        6.5,
+        9.0,
+        7.25
+      ],
+      "to": [
+        9.5,
+        12.0,
+        8.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.0,
+            4.0,
+            10.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "south": {
+          "uv": [
+            6.0,
+            4.0,
+            10.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            4.0,
+            8.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            4.0,
+            8.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "up": {
+          "uv": [
+            6.0,
+            4.0,
+            10.0,
+            6.0
+          ],
+          "texture": "#blossom"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            4.0,
+            10.0,
+            6.0
+          ],
+          "texture": "#blossom"
+        }
+      }
+    },
+    {
+      "name": "blossom_lower_front",
+      "from": [
+        7.25,
+        9.0,
+        6.5
+      ],
+      "to": [
+        8.75,
+        12.0,
+        7.25
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "south": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "east": {
+          "uv": [
+            7.0,
+            4.0,
+            8.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "west": {
+          "uv": [
+            7.0,
+            4.0,
+            8.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "up": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            5.0
+          ],
+          "texture": "#blossom"
+        },
+        "down": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            5.0
+          ],
+          "texture": "#blossom"
+        }
+      }
+    },
+    {
+      "name": "blossom_lower_back",
+      "from": [
+        7.25,
+        9.0,
+        8.75
+      ],
+      "to": [
+        8.75,
+        12.0,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "south": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "east": {
+          "uv": [
+            7.0,
+            4.0,
+            8.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "west": {
+          "uv": [
+            7.0,
+            4.0,
+            8.0,
+            8.0
+          ],
+          "texture": "#blossom"
+        },
+        "up": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            5.0
+          ],
+          "texture": "#blossom"
+        },
+        "down": {
+          "uv": [
+            7.0,
+            4.0,
+            9.0,
+            5.0
+          ],
+          "texture": "#blossom"
+        }
+      }
+    },
+    {
+      "name": "blossom_upper",
+      "from": [
+        7.25,
+        12.0,
+        7.25
+      ],
+      "to": [
+        8.75,
+        13.5,
+        8.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.0,
+            2.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#blossom"
+        },
+        "south": {
+          "uv": [
+            7.0,
+            2.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#blossom"
+        },
+        "east": {
+          "uv": [
+            7.0,
+            2.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#blossom"
+        },
+        "west": {
+          "uv": [
+            7.0,
+            2.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#blossom"
+        },
+        "up": {
+          "uv": [
+            7.0,
+            2.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#blossom"
+        },
+        "down": {
+          "uv": [
+            7.0,
+            2.0,
+            9.0,
+            4.0
+          ],
+          "texture": "#blossom"
+        }
+      }
+    },
+    {
+      "name": "torchflower_leaves_1",
+      "from": [
+        2.5999999999999996,
+        3.0,
+        8.0
+      ],
+      "to": [
+        13.399999999999999,
+        15.0,
+        8.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#leaves"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#leaves"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8.0,
+          9.0,
+          8.0
+        ],
+        "rescale": true
+      }
+    },
+    {
+      "name": "torchflower_leaves_2",
+      "from": [
+        8.0,
+        3.0,
+        2.5999999999999996
+      ],
+      "to": [
+        8.0,
+        15.0,
+        13.399999999999999
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#leaves"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#leaves"
+        }
+      },
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8.0,
+          9.0,
+          8.0
+        ],
+        "rescale": true
+      }
+    }
+  ]
+}

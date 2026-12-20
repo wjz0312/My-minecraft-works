@@ -1,0 +1,6 @@
+{
+  "parent": "plant3d:block/leaves4",
+  "textures": {
+    "all": "minecraft:block/mangrove_leaves"
+  }
+}
