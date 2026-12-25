@@ -3,7 +3,7 @@
   "textures": {
     "particle": "minecraft:block/cave_vines_plant_lit",
     "cross": "minecraft:block/cave_vines_plant_lit",
-    "berry": "minecraft:block/glow_berries"
+    "berry": "minecraft:item/glow_berries"
   },
   "elements": [
     {
