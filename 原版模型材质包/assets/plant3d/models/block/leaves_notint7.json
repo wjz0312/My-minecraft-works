@@ -1,5 +1,5 @@
 {
-  "credit": "Motschen's Better Leaves Lite (MIT) geometry reference; square 20px two-plane variants with 1:1 overlay by Crystalskies",
+  "credit": "3D leaf shell variant by Crystalskies0926; textures generated from vanilla leaf textures",
   "render_type": "minecraft:cutout_mipped",
   "parent": "block/block",
   "texture_size": [

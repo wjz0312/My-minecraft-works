@@ -1,2 +1,0 @@
-Leaf geometry structure adapted from Motschen's Better Leaves (MIT License).
-Textures are generated from vanilla 16x16 leaf textures; no Better Leaves textures are copied.
