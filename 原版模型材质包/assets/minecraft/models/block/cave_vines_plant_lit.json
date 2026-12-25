@@ -3,7 +3,7 @@
   "textures": {
     "particle": "minecraft:block/cave_vines_plant_lit",
     "cross": "minecraft:block/cave_vines_plant_lit",
-    "berry": "minecraft:item/glow_berries"
+    "berry": "minecraft:block/cave_vines_plant_lit"
   },
   "elements": [
     {
@@ -107,55 +107,55 @@
       "faces": {
         "north": {
           "uv": [
-            5,
+            13,
             9,
-            8,
-            12
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "south": {
           "uv": [
-            5,
+            13,
             9,
-            8,
-            12
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "east": {
           "uv": [
-            5,
+            13,
             9,
-            8,
-            12
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "west": {
           "uv": [
-            5,
+            13,
             9,
-            8,
-            12
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "up": {
           "uv": [
-            5,
+            13,
             9,
-            8,
-            12
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "down": {
           "uv": [
-            5,
+            13,
             9,
-            8,
-            12
+            14,
+            10
           ],
           "texture": "#berry"
         }
@@ -186,55 +186,55 @@
       "faces": {
         "north": {
           "uv": [
-            2,
-            8,
-            5,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "south": {
           "uv": [
-            2,
-            8,
-            5,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "east": {
           "uv": [
-            2,
-            8,
-            5,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "west": {
           "uv": [
-            2,
-            8,
-            5,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "up": {
           "uv": [
-            2,
-            8,
-            5,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "down": {
           "uv": [
-            2,
-            8,
-            5,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         }
@@ -265,55 +265,55 @@
       "faces": {
         "north": {
           "uv": [
-            2,
+            13,
             9,
-            5,
-            12
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "south": {
           "uv": [
-            2,
+            13,
             9,
-            5,
-            12
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "east": {
           "uv": [
-            2,
+            13,
             9,
-            5,
-            12
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "west": {
           "uv": [
-            2,
+            13,
             9,
-            5,
-            12
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "up": {
           "uv": [
-            2,
+            13,
             9,
-            5,
-            12
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "down": {
           "uv": [
-            2,
+            13,
             9,
-            5,
-            12
+            14,
+            10
           ],
           "texture": "#berry"
         }
@@ -344,55 +344,55 @@
       "faces": {
         "north": {
           "uv": [
-            4,
-            8,
-            7,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "south": {
           "uv": [
-            4,
-            8,
-            7,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "east": {
           "uv": [
-            4,
-            8,
-            7,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "west": {
           "uv": [
-            4,
-            8,
-            7,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "up": {
           "uv": [
-            4,
-            8,
-            7,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "down": {
           "uv": [
-            4,
-            8,
-            7,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         }
@@ -423,55 +423,55 @@
       "faces": {
         "north": {
           "uv": [
-            2,
-            8,
-            5,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "south": {
           "uv": [
-            2,
-            8,
-            5,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "east": {
           "uv": [
-            2,
-            8,
-            5,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "west": {
           "uv": [
-            2,
-            8,
-            5,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "up": {
           "uv": [
-            2,
-            8,
-            5,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         },
         "down": {
           "uv": [
-            2,
-            8,
-            5,
-            11
+            13,
+            9,
+            14,
+            10
           ],
           "texture": "#berry"
         }
