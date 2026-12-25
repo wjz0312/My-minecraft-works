@@ -1,0 +1,412 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "minecraft:block/cave_vines_lit",
+    "cross": "minecraft:block/cave_vines_lit",
+    "berry": "minecraft:block/glow_berries"
+  },
+  "elements": [
+    {
+      "from": [
+        0.8,
+        0,
+        8
+      ],
+      "to": [
+        15.2,
+        16,
+        8
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45,
+        "rescale": true
+      },
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#cross"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#cross"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        0,
+        0.8
+      ],
+      "to": [
+        8,
+        16,
+        15.2
+      ],
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45,
+        "rescale": true
+      },
+      "shade": false,
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#cross"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#cross"
+        }
+      }
+    },
+    {
+      "name": "glow_berry_1",
+      "from": [
+        3.825,
+        11.425,
+        3.825
+      ],
+      "to": [
+        6.975,
+        14.575,
+        6.975
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            8,
+            5,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "south": {
+          "uv": [
+            2,
+            8,
+            5,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "east": {
+          "uv": [
+            2,
+            8,
+            5,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "west": {
+          "uv": [
+            2,
+            8,
+            5,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "up": {
+          "uv": [
+            2,
+            8,
+            5,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "down": {
+          "uv": [
+            2,
+            8,
+            5,
+            11
+          ],
+          "texture": "#berry"
+        }
+      },
+      "rotation": {
+        "origin": [
+          5.4,
+          13.0,
+          5.4
+        ],
+        "axis": "z",
+        "angle": 12,
+        "rescale": false
+      }
+    },
+    {
+      "name": "glow_berry_2",
+      "from": [
+        7.625,
+        5.925,
+        7.625
+      ],
+      "to": [
+        10.775,
+        9.075,
+        10.775
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            8,
+            7,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "south": {
+          "uv": [
+            4,
+            8,
+            7,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "east": {
+          "uv": [
+            4,
+            8,
+            7,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "west": {
+          "uv": [
+            4,
+            8,
+            7,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "up": {
+          "uv": [
+            4,
+            8,
+            7,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "down": {
+          "uv": [
+            4,
+            8,
+            7,
+            11
+          ],
+          "texture": "#berry"
+        }
+      },
+      "rotation": {
+        "origin": [
+          9.2,
+          7.5,
+          9.2
+        ],
+        "axis": "x",
+        "angle": -14,
+        "rescale": false
+      }
+    },
+    {
+      "name": "glow_berry_3",
+      "from": [
+        8.625,
+        10.925,
+        8.625
+      ],
+      "to": [
+        11.775,
+        14.075,
+        11.775
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "south": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "east": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "west": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "up": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "down": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        }
+      },
+      "rotation": {
+        "origin": [
+          10.2,
+          12.5,
+          10.2
+        ],
+        "axis": "y",
+        "angle": 24,
+        "rescale": false
+      }
+    },
+    {
+      "name": "glow_berry_4",
+      "from": [
+        4.225,
+        3.225,
+        4.225
+      ],
+      "to": [
+        7.375,
+        6.375,
+        7.375
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "south": {
+          "uv": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "east": {
+          "uv": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "west": {
+          "uv": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "up": {
+          "uv": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "down": {
+          "uv": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "texture": "#berry"
+        }
+      },
+      "rotation": {
+        "origin": [
+          5.8,
+          4.8,
+          5.8
+        ],
+        "axis": "z",
+        "angle": -15,
+        "rescale": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "parent": "minecraft:block/block",
+  "gui_light": "side",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        3.0,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        3.0,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  },
+  "textures": {
+    "particle": "minecraft:item/glow_berries",
+    "berry": "minecraft:item/glow_berries"
+  },
+  "elements": [
+    {
+      "name": "berry_base_left",
+      "from": [
+        5.1,
+        5.0,
+        5.1
+      ],
+      "to": [
+        8.1,
+        8.0,
+        8.1
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            8,
+            5,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "south": {
+          "uv": [
+            2,
+            8,
+            5,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "east": {
+          "uv": [
+            2,
+            8,
+            5,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "west": {
+          "uv": [
+            2,
+            8,
+            5,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "up": {
+          "uv": [
+            2,
+            8,
+            5,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "down": {
+          "uv": [
+            2,
+            8,
+            5,
+            11
+          ],
+          "texture": "#berry"
+        }
+      }
+    },
+    {
+      "name": "berry_base_right",
+      "from": [
+        7.9,
+        5.0,
+        5.1
+      ],
+      "to": [
+        10.9,
+        8.0,
+        8.1
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            8,
+            7,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "south": {
+          "uv": [
+            4,
+            8,
+            7,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "east": {
+          "uv": [
+            4,
+            8,
+            7,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "west": {
+          "uv": [
+            4,
+            8,
+            7,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "up": {
+          "uv": [
+            4,
+            8,
+            7,
+            11
+          ],
+          "texture": "#berry"
+        },
+        "down": {
+          "uv": [
+            4,
+            8,
+            7,
+            11
+          ],
+          "texture": "#berry"
+        }
+      }
+    },
+    {
+      "name": "berry_base_back",
+      "from": [
+        6.5,
+        5.0,
+        7.7
+      ],
+      "to": [
+        9.5,
+        8.0,
+        10.7
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "south": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "east": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "west": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "up": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "down": {
+          "uv": [
+            5,
+            9,
+            8,
+            12
+          ],
+          "texture": "#berry"
+        }
+      }
+    },
+    {
+      "name": "berry_top",
+      "from": [
+        6.5,
+        8.0,
+        5.97
+      ],
+      "to": [
+        9.5,
+        11.0,
+        8.97
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "south": {
+          "uv": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "east": {
+          "uv": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "west": {
+          "uv": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "up": {
+          "uv": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "texture": "#berry"
+        },
+        "down": {
+          "uv": [
+            2,
+            9,
+            5,
+            12
+          ],
+          "texture": "#berry"
+        }
+      }
+    }
+  ]
+}
