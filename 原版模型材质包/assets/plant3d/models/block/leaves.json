@@ -3,8 +3,8 @@
   "render_type": "minecraft:cutout_mipped",
   "parent": "block/block",
   "texture_size": [
-    32,
-    32
+    16,
+    16
   ],
   "textures": {
     "top": "#all",
@@ -27,10 +27,10 @@
       "faces": {
         "north": {
           "uv": [
-            4,
-            4,
-            12,
-            12
+            0,
+            0,
+            16,
+            16
           ],
           "texture": "#all",
           "cullface": "north",
@@ -38,10 +38,10 @@
         },
         "east": {
           "uv": [
-            4,
-            4,
-            12,
-            12
+            0,
+            0,
+            16,
+            16
           ],
           "texture": "#all",
           "cullface": "east",
@@ -49,10 +49,10 @@
         },
         "south": {
           "uv": [
-            4,
-            4,
-            12,
-            12
+            0,
+            0,
+            16,
+            16
           ],
           "texture": "#all",
           "cullface": "south",
@@ -60,10 +60,10 @@
         },
         "west": {
           "uv": [
-            4,
-            4,
-            12,
-            12
+            0,
+            0,
+            16,
+            16
           ],
           "texture": "#all",
           "cullface": "west",
@@ -71,10 +71,10 @@
         },
         "up": {
           "uv": [
-            4,
-            4,
-            12,
-            12
+            0,
+            0,
+            16,
+            16
           ],
           "texture": "#top",
           "cullface": "up",
@@ -82,10 +82,10 @@
         },
         "down": {
           "uv": [
-            4,
-            4,
-            12,
-            12
+            0,
+            0,
+            16,
+            16
           ],
           "texture": "#bottom",
           "cullface": "down",

@@ -3,8 +3,8 @@
   "render_type": "minecraft:cutout_mipped",
   "parent": "block/block",
   "texture_size": [
-    32,
-    32
+    16,
+    16
   ],
   "textures": {
     "top": "#all",
@@ -27,60 +27,60 @@
       "faces": {
         "north": {
           "uv": [
-            4,
-            4,
-            12,
-            12
+            0,
+            0,
+            16,
+            16
           ],
           "texture": "#all",
           "cullface": "north"
         },
         "east": {
           "uv": [
-            4,
-            4,
-            12,
-            12
+            0,
+            0,
+            16,
+            16
           ],
           "texture": "#all",
           "cullface": "east"
         },
         "south": {
           "uv": [
-            4,
-            4,
-            12,
-            12
+            0,
+            0,
+            16,
+            16
           ],
           "texture": "#all",
           "cullface": "south"
         },
         "west": {
           "uv": [
-            4,
-            4,
-            12,
-            12
+            0,
+            0,
+            16,
+            16
           ],
           "texture": "#all",
           "cullface": "west"
         },
         "up": {
           "uv": [
-            4,
-            4,
-            12,
-            12
+            0,
+            0,
+            16,
+            16
           ],
           "texture": "#top",
           "cullface": "up"
         },
         "down": {
           "uv": [
-            4,
-            4,
-            12,
-            12
+            0,
+            0,
+            16,
+            16
           ],
           "texture": "#bottom",
           "cullface": "down"
@@ -88,10 +88,136 @@
       }
     },
     {
-      "name": "outer_plane_1",
+      "name": "outer_plane_1_00",
       "from": [
         -6.4,
         -4.6,
+        8.0
+      ],
+      "to": [
+        7.999999999999999,
+        8.0,
+        8.0
+      ],
+      "rotation": {
+        "angle": 168,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#all"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#all"
+        }
+      }
+    },
+    {
+      "name": "outer_plane_1_01",
+      "from": [
+        -6.4,
+        8.0,
+        8.0
+      ],
+      "to": [
+        7.999999999999999,
+        20.6,
+        8.0
+      ],
+      "rotation": {
+        "angle": 168,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#all"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#all"
+        }
+      }
+    },
+    {
+      "name": "outer_plane_1_10",
+      "from": [
+        7.999999999999999,
+        -4.6,
+        8.0
+      ],
+      "to": [
+        22.4,
+        8.0,
+        8.0
+      ],
+      "rotation": {
+        "angle": 168,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#all"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#all"
+        }
+      }
+    },
+    {
+      "name": "outer_plane_1_11",
+      "from": [
+        7.999999999999999,
+        8.0,
         8.0
       ],
       "to": [
@@ -112,28 +238,154 @@
         "north": {
           "uv": [
             0,
-            1,
+            0,
             16,
-            15
+            16
           ],
           "texture": "#all"
         },
         "south": {
           "uv": [
             0,
-            1,
+            0,
             16,
-            15
+            16
           ],
           "texture": "#all"
         }
       }
     },
     {
-      "name": "outer_plane_2",
+      "name": "outer_plane_2_00",
       "from": [
         -6.4,
         -4.6,
+        8.0
+      ],
+      "to": [
+        7.999999999999999,
+        8.0,
+        8.0
+      ],
+      "rotation": {
+        "angle": 22,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#all"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#all"
+        }
+      }
+    },
+    {
+      "name": "outer_plane_2_01",
+      "from": [
+        -6.4,
+        8.0,
+        8.0
+      ],
+      "to": [
+        7.999999999999999,
+        20.6,
+        8.0
+      ],
+      "rotation": {
+        "angle": 22,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#all"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#all"
+        }
+      }
+    },
+    {
+      "name": "outer_plane_2_10",
+      "from": [
+        7.999999999999999,
+        -4.6,
+        8.0
+      ],
+      "to": [
+        22.4,
+        8.0,
+        8.0
+      ],
+      "rotation": {
+        "angle": 22,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#all"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#all"
+        }
+      }
+    },
+    {
+      "name": "outer_plane_2_11",
+      "from": [
+        7.999999999999999,
+        8.0,
         8.0
       ],
       "to": [
@@ -154,18 +406,18 @@
         "north": {
           "uv": [
             0,
-            1,
+            0,
             16,
-            15
+            16
           ],
           "texture": "#all"
         },
         "south": {
           "uv": [
             0,
-            1,
+            0,
             16,
-            15
+            16
           ],
           "texture": "#all"
         }
